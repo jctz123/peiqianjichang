@@ -4,7 +4,6 @@
 
 如果你正在搜索 **赔钱机场官网、赔钱机场优惠码、赔钱机场套餐价格、赔钱机场怎么样、赔钱机场节点** 等信息，可以通过本文了解套餐规格、设备数量、价格差异以及购买前需要注意的问题。
 
-
 - **赔钱机场官网：** [赔钱.com](https://go2lk.pages.dev/53mwny)
 
 ## 目录
@@ -27,7 +26,6 @@
 
 - **赔钱机场官网：** [赔钱.com](https://go2lk.pages.dev/53mwny)
 
-
 **当前正在使用的官网域名：**
 
 - [https://www.赔钱机场.site](https://www.赔钱机场.site/register?code=RJXPmRBE&cover=sfw) （推荐）
@@ -39,8 +37,7 @@
 
 某一个域名访问有问题时，可尝试访问其他域名
 
-
-官网频道群
+**官网频道群**
 
 tg群：https://t.me/peiqianjichang1
 
