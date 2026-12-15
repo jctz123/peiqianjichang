@@ -37,9 +37,10 @@
 
 某一个域名访问有问题时，可尝试访问其他域名
 
-**官网频道群**
+**赔钱机场TG频道群：**
 
-tg群：https://t.me/peiqianjichang1
+TG群：https://t.me/peiqianjichang1  
+频道：https://t.me/peiqianjichangpd
 
 ## 二、赔钱机场简介
 
